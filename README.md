@@ -1,2 +1,2 @@
 # Searching Movie 
-Live Demo:. https://github.com/hancydhiraj46-pixel/Seaching-Movies.git
+Live Demo:.https://hancydhiraj46-pixel.github.io/Seaching-Movies/?utm_source=chatgpt.com
