@@ -1,2 +1,2 @@
 # Searching Movie 
-Live Demo:.https://seaching-movies.vercel.app/
+Live Demo:.https://movieapp-beta-eosin.vercel.app/
